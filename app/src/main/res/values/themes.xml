@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EscalaFe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/marrom_escuro</item>
+        <item name="colorPrimaryVariant">@color/marrom_fundo</item>
+        <item name="colorOnPrimary">@color/bege</item>
+        <item name="colorSecondary">@color/dourado</item>
+        <item name="colorSecondaryVariant">@color/dourado_escuro</item>
+        <item name="colorOnSecondary">@color/marrom_fundo</item>
+        <item name="android:colorBackground">@color/bege</item>
+        <item name="colorSurface">@color/branco</item>
+        <item name="colorOnBackground">@color/dourado</item>
+        <item name="colorOnSurface">@color/dourado_escuro</item>
+
+        <!-- Botões -->
+        <item name="materialButtonStyle">@style/BotaoPrimario</item>
+
+        <!-- Campos de texto -->
+        <item name="textInputStyle">@style/CampoTexto</item>
+    </style>
+
+    <style name="BotaoPrimario" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/dourado</item>
+        <item name="android:textColor">@color/marrom_fundo</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BotaoOutline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/marrom_escuro</item>
+        <item name="android:textColor">@color/marrom_escuro</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="CampoTexto" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/dourado</item>
+        <item name="hintTextColor">@color/marrom_medio</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <style name="DialogClaro" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="android:background">@color/bege</item>
+        <item name="android:textColor">@color/marrom_escuro</item>
+        <item name="colorPrimary">@color/dourado</item>
+    </style>
+
+    <style name="Theme.EscalaFe.Splash" parent="Theme.EscalaFe">
+        <item name="android:statusBarColor">@color/marrom_escuro</item>
+        <item name="android:navigationBarColor">@color/marrom_escuro</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

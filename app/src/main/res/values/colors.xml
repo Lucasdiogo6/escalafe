@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="marrom_escuro">#5C3D2E</color>
+    <color name="marrom_medio">#8B7355</color>
+    <color name="marrom_fundo">#3D2B1F</color>
+    <color name="dourado">#D4A855</color>
+    <color name="dourado_escuro">#B8862E</color>
+    <color name="bege">#FAF6F0</color>
+    <color name="bege_escuro">#EDE0CC</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="texto_escuro">#2C1A0E</color>
+    <color name="texto_medio">#6B4E35</color>
+</resources>

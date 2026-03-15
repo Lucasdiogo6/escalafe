@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488184370670",
+    "project_id": "escalafe-43f74",
+    "storage_bucket": "escalafe-43f74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488184370670:android:d5fc9a6cf4c1dd47bcaaff",
+        "android_client_info": {
+          "package_name": "com.luckskn.escalafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxExP8fNx9n75Ywa3vxZehxIg_4KtppI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
